@@ -1,22 +1,23 @@
-## Dockerfile for React client
+# Dockerfile
+**** Dockerfile for React client
 __FROM node:18-alpine
 
-## Working directory be app
-****WORKDIR src/app
+**** Working directory be app
+__WORKDIR src/app
 
-## Install Dependencies
-****COPY package.json .
+**** Install Dependencies
+__COPY package.json .
 
-## Installing dependencies
-****RUN npm install
+**** Installing dependencies
+__RUN npm install
 
-## copy local files to app folder
-****COPY . .
+**** copy local files to app folder
+__COPY . .
 
-##Exports
-****EXPOSE 8000
+**** Exports
+__EXPOSE 8000
 
-****CMD ["npm","start"]
+__CMD ["npm","start"]
 
 ****FROM node:18-alpine : Cette ligne spécifie l'image de base à utiliser pour le conteneur, dans ce cas, l'image node:18.16-alpine. Il s'agit d'une ****image légère basée sur Alpine Linux contenant Node.js.
 
