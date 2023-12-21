@@ -1,20 +1,19 @@
 # Dockerfile
-**** Dockerfile for React client
+###  Dockerfile for React client
 __FROM node:18-alpine
-
-**** Working directory be app
+### Working directory be app
 __WORKDIR src/app
 
-**** Install Dependencies
+### Install Dependencies
 __COPY package.json .
 
-**** Installing dependencies
+### Installing dependencies
 __RUN npm install
 
-**** copy local files to app folder
+### copy local files to app folder
 __COPY . .
 
-**** Exports
+###  Exports
 __EXPOSE 8000
 
 __CMD ["npm","start"]
