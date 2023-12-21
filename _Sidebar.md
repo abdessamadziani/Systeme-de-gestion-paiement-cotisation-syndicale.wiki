@@ -1,4 +1,3 @@
-# Dockerfile
 ## Dockerfile for React client
 __FROM node:18-alpine
 
